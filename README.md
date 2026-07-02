@@ -1,5 +1,7 @@
 # require-assigned-issue-poc
 
+Draft note: work in progress on the wording clarification.
+
 Test bed for the `require-assigned-issue` GitHub Actions workflow proposed in
 https://github.com/open-telemetry/opentelemetry-python/pull/5386.
 
